@@ -24,3 +24,10 @@ hs_err_pid*
 replay_pid*
 
 .vscode/
+
+# Local Java and VS Code files
+.vscode/
+.java-bin/
+.java-cli-bin/
+bin/
+
