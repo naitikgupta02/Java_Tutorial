@@ -23,6 +23,8 @@ public class MovieTicketBooking {
         else{
             System.out.println("Invalid input");
             }
+            sc.close();
+            
         }
 }
 
