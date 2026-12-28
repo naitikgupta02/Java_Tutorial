@@ -5,16 +5,13 @@ public class Prime_number_check {
         Scanner sc=new Scanner(System.in);
         System.out.print("Enter a number :");
         int num=sc.nextInt();
-
         boolean isprime=num>1;
             for(int i=2;i<num;i++){
                 if(num%i==0){
                     isprime=false;
                     break;
-                System.out.println();
                 }
             }
-
             if(isprime){
                 System.out.println("Prime Number");
             }

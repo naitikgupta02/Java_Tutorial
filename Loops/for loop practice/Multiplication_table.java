@@ -23,6 +23,5 @@ public class Multiplication_table {
 
 
 // 15. Print all prime numbers from 1 to N.
-// 16. Find sum of even and odd numbers separately.
 // 17. Print star patterns using nested for loops.
 // 18. Print number patterns using nested for loops.
